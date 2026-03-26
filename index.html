@@ -1,311 +1,462 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>How to Survive &amp; Thrive In the High Tech World of AI</title>
-    <meta name="description" content="The world's first fully autonomous AI podcast — where every operational function is powered by KGU International, and every sponsor gets a digital twin that works 24/7.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Survive &amp; Thrive In the High Tech World of AI</title>
+  <meta name="description" content="The world's first fully autonomous AI podcast — where every operational function is powered by KGU International, and every sponsor gets a digital twin that works 24/7." />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!-- Spline 3D Viewer -->
+  <script type="module" src="https://unpkg.com/@splinetool/viewer@1.9.82/build/spline-viewer.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
 
-    <!-- Navbar -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#" class="nav-brand">
-                <span class="brand-kgu">KGU INTERNATIONAL</span>
-            </a>
-            <div class="nav-links" id="navLinks">
-                <a href="#about" class="nav-link">About</a>
-                <a href="#podcast" class="nav-link">The Podcast</a>
-                <a href="#hosts" class="nav-link">Hosts</a>
-                <a href="#principles" class="nav-link">Principles</a>
-            </div>
-            <a href="#join" class="btn btn-gold nav-cta">Join the Waitlist</a>
-            <div class="hamburger" id="hamburger">
-                <i class="fas fa-bars"></i>
-            </div>
+  <!-- ─── FIXED BRAND CHROME ─── -->
+  <div class="kgu-badge">
+    <span class="kgu-badge-text">KGU INTERNATIONAL</span>
+  </div>
+  <div class="time-badge" id="clock">--:-- --</div>
+
+  <!-- ─── NAVBAR ─── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-links" id="navLinks">
+        <a href="#about"      class="nav-link">Mission</a>
+        <a href="#hosts"      class="nav-link">Hosts</a>
+        <a href="#listen"     class="nav-link">Listen</a>
+        <a href="#audience"   class="nav-link">Audience</a>
+        <a href="#principles" class="nav-link">Principles</a>
+      </div>
+      <a href="#join" class="btn btn-gold">Join the Waitlist</a>
+      <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════
+       HERO — with Spline 3D background
+       ═══════════════════════════════════ -->
+  <div class="hero">
+
+    <!-- Spline 3D scene — sits behind hero content -->
+    <div class="spline-bg">
+      <spline-viewer
+        url="https://prod.spline.design/kZDDjO5HlWTakEYB/scene.splinecode"
+        loading-anim-type="spinner-small-dark"
+      ></spline-viewer>
+    </div>
+
+    <!-- Overlay gradients so text stays readable -->
+    <div class="hero-overlay"></div>
+
+    <div class="fade-in-up" style="position:relative;z-index:2;text-align:center;max-width:860px;padding:0 20px;">
+      <p class="hero-eyebrow">Sponsorship Opportunity &nbsp;&bull;&nbsp; 2026</p>
+      <h1 class="hero-title">
+        How to <span class="gold">Survive</span> &amp; Thrive<br />
+        in a High-Tech<br />
+        World of <span class="gold">AI</span>
+      </h1>
+      <p class="hero-sub">The world's first fully autonomous AI podcast — where every operational function is powered by KGU International, and every sponsor gets a digital twin that works 24/7.</p>
+
+      <div class="hero-hosts">
+        <div class="host-tag">
+          <span class="host-name">JC Coffey</span>
+          <span class="host-role">Co-Host &amp; Managing Partner</span>
         </div>
-    </nav>
+        <div class="host-divider"></div>
+        <div class="host-tag">
+          <span class="host-name">George Dubec</span>
+          <span class="host-role">Co-Host &amp; Strategic Director</span>
+        </div>
+      </div>
 
-    <!-- Hero Section -->
-    <header class="hero" id="home">
-        <div class="hero-glow"></div>
-        <div class="hero-content fade-in-up">
+      <div class="chips">
+        <div class="chip c-gold">No Human Left Behind</div>
+        <div class="chip c-gold">The Love Effect</div>
+        <div class="chip c-gold">Digital Twin Technology</div>
+        <div class="chip">24/7 Autonomous AI</div>
+        <div class="chip">15 Foundational Principles</div>
+      </div>
 
-            <div class="hero-badge">SPONSORSHIP OPPORTUNITY &nbsp;&bull;&nbsp; 2026</div>
+      <div class="hero-actions">
+        <a href="#join"   class="btn btn-gold btn-large">Join The Waitlist</a>
+        <a href="#listen" class="btn btn-outline btn-large">Tune In</a>
+      </div>
+    </div>
 
-            <h1 class="hero-title">
-                How to <span class="text-gold">Survive</span> &amp; Thrive<br>
-                in a High-Tech<br>
-                World of <span class="text-gold-bright">AI</span>
-            </h1>
+    <a href="#about" class="scroll-indicator">
+      <span>Scroll</span>
+      <i class="fas fa-arrow-down"></i>
+    </a>
+  </div>
 
-            <p class="hero-subtitle">
-                The world's first fully autonomous AI podcast — where every operational function is powered by KGU International, and every sponsor gets a digital twin that works 24/7.
-            </p>
+  <!-- ═══════════════════════════════════
+       MISSION
+       ═══════════════════════════════════ -->
+  <section id="about">
+    <div class="page">
+      <div class="slide-label reveal">Our Mission</div>
+      <h2 class="section-h reveal">Built on Two<br /><span class="gold">Unbreakable</span> Beliefs</h2>
+      <p class="section-sub reveal">Fifteen foundational principles guide every episode. Two anchor everything we do — and define every brand we partner with.</p>
 
-            <div class="hosts-bar">
-                <div class="host-item">
-                    <div class="host-name">JC Coffey</div>
-                    <div class="host-title">CO-HOST &amp; MANAGING PARTNER</div>
-                </div>
-                <div class="hosts-divider"></div>
-                <div class="host-item">
-                    <div class="host-name">George Dubec</div>
-                    <div class="host-title">CO-HOST &amp; STRATEGIC DIRECTOR</div>
-                </div>
+      <div class="mission-grid reveal-group">
+        <div class="mission-card">
+          <div class="icon">🤝</div>
+          <h3>No Human Left Behind</h3>
+          <p>Technology must serve people — not replace them. Every episode, every principle, every sponsor we accept must carry this commitment. Your brand doesn't just get an audience — it gets an ethical endorsement.</p>
+        </div>
+        <div class="mission-card">
+          <div class="icon">❤️</div>
+          <h3>The Love Effect</h3>
+          <p>The most powerful enterprises are built on empathy, not just efficiency. We bridge hyper-advanced AI with the human experience — and our sponsors are the brands brave enough to stand in that gap with us.</p>
+        </div>
+      </div>
+
+      <div class="quote-block reveal">
+        <blockquote>"Every person who listens to this show will leave knowing exactly how to survive — and <span class="gold">thrive</span> — in the AI revolution."</blockquote>
+        <p class="quote-sub">JC Coffey &nbsp;&amp;&nbsp; George Dubec — Co-Hosts</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       HOSTS
+       ═══════════════════════════════════ -->
+  <section id="hosts">
+    <div class="page">
+      <div class="slide-label reveal">The Hosts</div>
+      <h2 class="section-h reveal">The Minds<br />Behind the <span class="gold">Mic</span></h2>
+      <p class="section-sub reveal">Two industry veterans. One mission: make AI accessible, actionable, and human.</p>
+
+      <div class="host-cards reveal-group">
+        <div class="host-card">
+          <div class="host-card-topbar"></div>
+          <img src="jc_studio.jpg" alt="JC Coffey" />
+          <div class="host-card-body">
+            <div class="host-card-role">Co-Host &amp; Managing Partner</div>
+            <div class="host-card-name">JC Coffey</div>
+            <p class="host-card-bio">Founder of KGU International and architect of the world's first fully autonomous AI podcast C-suite. Entrepreneur, AI operator, and host who bridges hyper-advanced technology with human empathy — driven by the belief that no human should be left behind by the AI revolution.</p>
+            <div class="host-card-tags">
+              <span class="host-tag-pill gold-pill">KGU International</span>
+              <span class="host-tag-pill dim-pill">AI Operator</span>
+              <span class="host-tag-pill dim-pill">Entrepreneur</span>
             </div>
-
-            <div class="pill-tags">
-                <span class="pill">No Human Left Behind</span>
-                <span class="pill">The Love Effect</span>
-                <span class="pill pill-active">Digital Twin Technology</span>
-                <span class="pill">24/7 Autonomous AI</span>
-                <span class="pill">15 Foundational Principles</span>
+          </div>
+        </div>
+        <div class="host-card">
+          <div class="host-card-topbar"></div>
+          <img src="george_studio.jpg" alt="George Dubec" />
+          <div class="host-card-body">
+            <div class="host-card-role">Co-Host &amp; Strategic Director</div>
+            <div class="host-card-name">George Dubec</div>
+            <p class="host-card-bio">Author of <em>Ultimate Networking</em> and seasoned business strategist with decades of experience helping executives unlock human capital through connection. George brings the relationship intelligence and real-world business acumen that grounds every episode in actionable strategy.</p>
+            <div class="host-card-tags">
+              <span class="host-tag-pill gold-pill">Ultimate Networking</span>
+              <span class="host-tag-pill dim-pill">Author</span>
+              <span class="host-tag-pill dim-pill">Business Strategist</span>
             </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-            <div class="hero-actions">
-                <a href="#join" class="btn btn-gold btn-large">Join The Waitlist</a>
-                <a href="#podcast" class="btn btn-outline btn-large">Discover the Show</a>
-            </div>
+  <!-- ═══════════════════════════════════
+       TALK RADIO CONSOLE
+       ═══════════════════════════════════ -->
+  <section id="listen" class="section-dark">
+    <div class="page">
+      <div class="slide-label reveal">Now Playing</div>
+      <h2 class="section-h reveal">The <span class="gold">Just the Facts</span><br />AI Podcast</h2>
+      <p class="section-sub reveal" style="margin-bottom:2.5rem;">Factual. Autonomous. Unfiltered. Two times a week — every Tuesday &amp; Thursday.</p>
+
+      <div class="radio-console reveal">
+        <!-- LED Strip -->
+        <div class="radio-led-strip">
+          <span class="led led-green"></span>
+          <span class="led led-gold"></span>
+          <span class="led led-gold"></span>
+          <span class="led led-dim"></span>
+          <span class="led led-dim"></span>
         </div>
 
-        <a href="#about" class="scroll-indicator">
-            <span>Scroll</span>
-            <i class="fas fa-arrow-down"></i>
-        </a>
-    </header>
+        <div class="radio-body">
+          <!-- Left — Station Info -->
+          <div class="radio-left">
+            <div class="on-air-badge">
+              <span class="on-air-dot"></span>
+              COMING SOON
+            </div>
+            <div class="radio-station">THRIVE AI · FM 24/7</div>
+            <div class="radio-show-title">"How to Survive &amp; Thrive<br />in the High Tech World of AI"</div>
+            <div class="radio-episode">Episode 001 &nbsp;·&nbsp; Pilot</div>
+            <div class="radio-hosts-line">
+              <i class="fas fa-microphone-lines" style="color:var(--gold);margin-right:8px;"></i>
+              JC Coffey &amp; George Dubec
+            </div>
+          </div>
 
-    <!-- About Section -->
-    <section id="about" class="section">
-        <div class="container text-center mb-5 reveal">
-            <div class="section-badge">WHAT WE STAND FOR</div>
-            <h2 class="section-title">Built on <span class="text-gold">Truth</span>, Driven by <span class="text-gold">Solutions</span></h2>
-            <p class="section-description">We cut through the noise with facts, clarity, and real-world AI applications. No hype. No fear. Just the truth about where technology is taking us — and how to win.</p>
-        </div>
-        <div class="container grid-3 reveal-group">
-            <div class="card">
-                <div class="card-icon"><i class="fas fa-brain"></i></div>
-                <h3 class="card-title">Objective Logic</h3>
-                <p class="card-text">Every claim is backed by verifiable, credible sources. We eliminate bias and political spin to deliver absolute truth about AI and technology.</p>
+          <!-- Center — Waveform + Controls -->
+          <div class="radio-center">
+            <div class="radio-waveform" id="waveform">
+              <div class="rwave rwave1"></div>
+              <div class="rwave rwave2"></div>
+              <div class="rwave rwave3"></div>
+              <div class="rwave rwave4"></div>
+              <div class="rwave rwave5"></div>
+              <div class="rwave rwave4"></div>
+              <div class="rwave rwave3"></div>
+              <div class="rwave rwave6"></div>
+              <div class="rwave rwave2"></div>
+              <div class="rwave rwave5"></div>
+              <div class="rwave rwave3"></div>
+              <div class="rwave rwave1"></div>
             </div>
-            <div class="card">
-                <div class="card-icon"><i class="fas fa-robot"></i></div>
-                <h3 class="card-title">Autonomous Operations</h3>
-                <p class="card-text">Powered by the world's first AI C-Suite. From research to production, every function runs through an autonomous pipeline — 24 hours a day, 7 days a week.</p>
+            <div class="radio-progress">
+              <span class="radio-time" id="radioTime">--:--</span>
+              <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+              </div>
+              <span class="radio-time">Launch 2026</span>
             </div>
-            <div class="card">
-                <div class="card-icon"><i class="fas fa-shield-halved"></i></div>
-                <h3 class="card-title">No Human Left Behind</h3>
-                <p class="card-text">Our mission is to ensure every person can survive and thrive in the AI revolution — regardless of their technical background or resources.</p>
+            <div class="radio-controls">
+              <button class="radio-btn" id="prevBtn" aria-label="Previous">
+                <i class="fas fa-backward-step"></i>
+              </button>
+              <button class="radio-btn radio-btn-play" id="playBtn" aria-label="Play">
+                <i class="fas fa-play" id="playIcon"></i>
+              </button>
+              <button class="radio-btn" id="nextBtn" aria-label="Next">
+                <i class="fas fa-forward-step"></i>
+              </button>
             </div>
-        </div>
-    </section>
+          </div>
 
-    <!-- Podcast Section -->
-    <section id="podcast" class="section section-dark">
-        <div class="container grid-2 align-center">
-            <div class="reveal left">
-                <div class="section-badge">THE SHOW</div>
-                <h2 class="section-title">The "Just the Facts"<br>AI Podcast</h2>
-                <p class="section-description text-left">Factual information backed by meticulous research. Every episode answers the questions millions of people are too afraid to ask about AI — delivered with clarity, honesty, and actionable insight.</p>
-                <div class="feature-list">
-                    <div class="feature-item"><i class="fas fa-check-circle text-gold"></i> Fully cited, verifiable research</div>
-                    <div class="feature-item"><i class="fas fa-check-circle text-gold"></i> Zero partisan bias or spin</div>
-                    <div class="feature-item"><i class="fas fa-check-circle text-gold"></i> Actionable strategies for individuals &amp; businesses</div>
-                    <div class="feature-item"><i class="fas fa-check-circle text-gold"></i> AI-powered production — end to end</div>
-                    <div class="feature-item"><i class="fas fa-check-circle text-gold"></i> Digital twin sponsors that work 24/7</div>
-                </div>
+          <!-- Right — Features -->
+          <div class="radio-right">
+            <div class="radio-feature-list">
+              <div class="radio-feature"><i class="fas fa-check-circle"></i> Fully cited research</div>
+              <div class="radio-feature"><i class="fas fa-check-circle"></i> Zero partisan bias</div>
+              <div class="radio-feature"><i class="fas fa-check-circle"></i> AI-produced end to end</div>
+              <div class="radio-feature"><i class="fas fa-check-circle"></i> 2× per week</div>
+              <div class="radio-feature"><i class="fas fa-check-circle"></i> Digital twin sponsors</div>
             </div>
-            <div class="podcast-visual reveal right">
-                <div class="audio-card">
-                    <div class="audio-top">
-                        <div class="live-badge"><span class="live-dot"></span> COMING SOON</div>
-                        <h3>How to Survive &amp; Thrive</h3>
-                        <p>in the High Tech World of AI</p>
-                    </div>
-                    <div class="audio-waves">
-                        <div class="wave wave1"></div>
-                        <div class="wave wave2"></div>
-                        <div class="wave wave3"></div>
-                        <div class="wave wave4"></div>
-                        <div class="wave wave5"></div>
-                        <div class="wave wave3"></div>
-                        <div class="wave wave2"></div>
-                        <div class="wave wave1"></div>
-                    </div>
-                    <div class="audio-stats">
-                        <div class="stat-item"><span class="stat-num">24/7</span><span class="stat-label">Autonomous</span></div>
-                        <div class="stat-item"><span class="stat-num">AI</span><span class="stat-label">Powered</span></div>
-                        <div class="stat-item"><span class="stat-num">100%</span><span class="stat-label">Facts Only</span></div>
-                    </div>
-                </div>
+            <div class="radio-platforms">
+              <div class="radio-platform-label">COMING TO</div>
+              <div class="radio-platform-icons">
+                <i class="fab fa-spotify"></i>
+                <i class="fab fa-apple"></i>
+                <i class="fab fa-youtube"></i>
+                <i class="fas fa-podcast"></i>
+              </div>
             </div>
+          </div>
         </div>
-    </section>
 
-    <!-- Hosts Section -->
-    <section id="hosts" class="section">
-        <div class="container text-center mb-5 reveal">
-            <div class="section-badge">THE HOSTS</div>
-            <h2 class="section-title">Meet the <span class="text-gold">Minds</span> Behind the Mission</h2>
+        <!-- Ticker tape -->
+        <div class="radio-ticker">
+          <div class="ticker-inner">
+            <span>NOW BUILDING THE WORLD'S FIRST FULLY AUTONOMOUS AI PODCAST &nbsp;·&nbsp; </span>
+            <span>POWERED BY KGU INTERNATIONAL &nbsp;·&nbsp; </span>
+            <span>NO HUMAN LEFT BEHIND &nbsp;·&nbsp; </span>
+            <span>THE LOVE EFFECT IS REAL &nbsp;·&nbsp; </span>
+            <span>15 FOUNDATIONAL PRINCIPLES &nbsp;·&nbsp; </span>
+            <span>DIGITAL TWIN SPONSORS AVAILABLE &nbsp;·&nbsp; </span>
+            <span>LAUNCHING 2026 &nbsp;·&nbsp; </span>
+            <span>NOW BUILDING THE WORLD'S FIRST FULLY AUTONOMOUS AI PODCAST &nbsp;·&nbsp; </span>
+            <span>POWERED BY KGU INTERNATIONAL &nbsp;·&nbsp; </span>
+            <span>NO HUMAN LEFT BEHIND &nbsp;·&nbsp; </span>
+          </div>
         </div>
-        <div class="container grid-2 hosts-grid">
-            <div class="host-card reveal left">
-                <div class="host-photo-wrap">
-                    <img src="jc_portrait.jpg" alt="JC Coffey" class="host-photo">
-                    <div class="host-photo-glow"></div>
-                </div>
-                <div class="host-info">
-                    <div class="host-role-badge">CO-HOST &amp; MANAGING PARTNER</div>
-                    <h3 class="host-full-name">JC Coffey</h3>
-                    <p class="host-bio">Founder of KGU International and architect of the world's first fully autonomous AI podcast C-suite. Entrepreneur, AI operator, and host who bridges hyper-advanced technology with human empathy — driven by the belief that no human should be left behind by the AI revolution.</p>
-                    <div class="host-tags">
-                        <span class="mini-pill">AI Strategist</span>
-                        <span class="mini-pill">Entrepreneur</span>
-                        <span class="mini-pill">Digital Twin Pioneer</span>
-                    </div>
-                </div>
-            </div>
-            <div class="host-card reveal right">
-                <div class="host-photo-wrap">
-                    <img src="george_portrait.jpg" alt="George Dubec" class="host-photo">
-                    <div class="host-photo-glow"></div>
-                </div>
-                <div class="host-info">
-                    <div class="host-role-badge">CO-HOST &amp; STRATEGIC DIRECTOR</div>
-                    <h3 class="host-full-name">George Dubec</h3>
-                    <p class="host-bio">Strategic visionary and co-host bringing decades of executive leadership to the conversation. George brings the human perspective to technology's most complex questions — ensuring every discussion remains grounded in real-world impact and practical solutions.</p>
-                    <div class="host-tags">
-                        <span class="mini-pill">Executive Leader</span>
-                        <span class="mini-pill">Strategist</span>
-                        <span class="mini-pill">Futurist</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- Principles Section -->
-    <section id="principles" class="section section-dark">
-        <div class="container text-center mb-5 reveal">
-            <div class="section-badge">THE FOUNDATION</div>
-            <h2 class="section-title">15 <span class="text-gold">Foundational</span> Principles</h2>
-            <p class="section-description">The code we operate by. Every episode, every decision, every interaction is governed by these non-negotiable truths.</p>
-        </div>
-        <div class="container principles-grid reveal-group">
-            <div class="principle-card"><span class="p-num">01</span><span class="p-text">Truth above all — always cite verifiable sources</span></div>
-            <div class="principle-card"><span class="p-num">02</span><span class="p-text">No political affiliation or partisan bias</span></div>
-            <div class="principle-card"><span class="p-num">03</span><span class="p-text">No religion-based assumptions or exclusions</span></div>
-            <div class="principle-card"><span class="p-num">04</span><span class="p-text">Every human deserves access to AI education</span></div>
-            <div class="principle-card"><span class="p-num">05</span><span class="p-text">Solutions must be actionable and measurable</span></div>
-            <div class="principle-card"><span class="p-num">06</span><span class="p-text">Technology serves people — never replaces humanity</span></div>
-            <div class="principle-card"><span class="p-num">07</span><span class="p-text">Radical transparency in operations and intent</span></div>
-            <div class="principle-card"><span class="p-num">08</span><span class="p-text">The Love Effect — lead with empathy and care</span></div>
-            <div class="principle-card"><span class="p-num">09</span><span class="p-text">Facts are established before opinions are formed</span></div>
-            <div class="principle-card"><span class="p-num">10</span><span class="p-text">Continuous improvement — always learning, always evolving</span></div>
-            <div class="principle-card"><span class="p-num">11</span><span class="p-text">Sponsor relationships built on mutual value creation</span></div>
-            <div class="principle-card"><span class="p-num">12</span><span class="p-text">AI augments human potential — it does not diminish it</span></div>
-            <div class="principle-card"><span class="p-num">13</span><span class="p-text">Accountability — we own our mistakes publicly</span></div>
-            <div class="principle-card"><span class="p-num">14</span><span class="p-text">Community first — audience success defines our success</span></div>
-            <div class="principle-card"><span class="p-num">15</span><span class="p-text">The future is built today — act with urgency and purpose</span></div>
-        </div>
-    </section>
+  <!-- ═══════════════════════════════════
+       AUDIENCE
+       ═══════════════════════════════════ -->
+  <section id="audience">
+    <div class="page">
+      <div class="slide-label reveal">The Audience</div>
+      <h2 class="section-h reveal">Decision-Makers,<br />Not <span class="gold">Spectators</span></h2>
+      <p class="section-sub reveal">Our listeners don't consume content passively — they act on it. They are the exact buyers your sales team is trying to reach.</p>
 
-    <!-- Join / CTA Section -->
-    <section id="join" class="section cta-section">
-        <div class="cta-glow"></div>
-        <div class="container grid-2 align-center">
-            <div class="cta-content reveal left">
-                <div class="section-badge">JOIN THE MOVEMENT</div>
-                <h2 class="section-title">Be Part of the<br><span class="text-gold">Revolution</span></h2>
-                <p class="cta-text">Whether you're an individual wanting to master AI, a business ready to automate, or a sponsor who wants a digital twin working for you 24/7 — this is where you start.</p>
-                <div class="cta-perks">
-                    <div class="perk-item"><i class="fas fa-bolt text-gold"></i> Early access to all episodes</div>
-                    <div class="perk-item"><i class="fas fa-users text-gold"></i> Private community access</div>
-                    <div class="perk-item"><i class="fas fa-star text-gold"></i> Sponsorship priority placement</div>
-                </div>
-            </div>
-            <div class="cta-form-wrapper reveal right">
-                <form id="joinForm" class="glass-form">
-                    <h3 class="form-title">Join the Waitlist</h3>
-                    <div class="form-group">
-                        <label for="name">Full Name</label>
-                        <input type="text" id="name" placeholder="Your full name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Email Address</label>
-                        <input type="email" id="email" placeholder="your@email.com" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="interest">I'm interested as a...</label>
-                        <select id="interest" required>
-                            <option value="">Select your role</option>
-                            <option value="listener">Listener / Community Member</option>
-                            <option value="sponsor">Sponsor / Brand Partner</option>
-                            <option value="business">Business Owner / Executive</option>
-                            <option value="expert">AI Expert / Collaborator</option>
-                            <option value="media">Media / Press</option>
-                        </select>
-                    </div>
-                    <button type="submit" id="submitBtn" class="btn btn-gold btn-block">Reserve My Spot</button>
-                    <div class="form-status" id="formStatus"></div>
-                </form>
-            </div>
+      <div class="stats-row reveal-group">
+        <div class="stat-card">
+          <div class="stat-num">78%</div>
+          <div class="stat-label">Hold direct budget authority<br />over $1M+ technology purchases</div>
         </div>
-    </section>
+        <div class="stat-card">
+          <div class="stat-num sm">C-Suite</div>
+          <div class="stat-label">Primary audience: CEOs, CTOs,<br />CMOs &amp; VPs at enterprise firms</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">24/7</div>
+          <div class="stat-label">AI avatars engage your audience<br />even when episodes aren't playing</div>
+        </div>
+      </div>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-inner">
-            <div class="footer-brand">
-                <span class="brand-kgu footer-brand-kgu">KGU INTERNATIONAL</span>
-                <p class="footer-tagline">How to Survive &amp; Thrive in the High Tech World of AI</p>
-                <p class="footer-desc">The world's first fully autonomous AI podcast. Powered by KGU International.</p>
-                <div class="social-links">
-                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                    <a href="#" aria-label="Podcast"><i class="fas fa-podcast"></i></a>
-                </div>
-            </div>
-            <div class="footer-links-col">
-                <h4>Navigate</h4>
-                <ul>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#podcast">The Podcast</a></li>
-                    <li><a href="#hosts">Hosts</a></li>
-                    <li><a href="#principles">Principles</a></li>
-                    <li><a href="#join">Join</a></li>
-                </ul>
-            </div>
-            <div class="footer-links-col">
-                <h4>Resources</h4>
-                <ul>
-                    <li><a href="sponsor_pitch_deck.html" target="_blank">Sponsor Deck</a></li>
-                    <li><a href="#join">Media Kit</a></li>
-                    <li><a href="#join">Advertising</a></li>
-                    <li><a href="#join">Contact</a></li>
-                </ul>
-            </div>
-            <div class="footer-contact-col">
-                <h4>Contact</h4>
-                <p><i class="fas fa-envelope"></i> contact@survivethrive.ai</p>
-                <p><i class="fas fa-globe"></i> kguinternational.com</p>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <div class="container">
-                <p>&copy; 2026 How to Survive &amp; Thrive In the High Tech World of AI &mdash; KGU International. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
+      <table class="audience-table reveal">
+        <thead>
+          <tr><th>Demographic</th><th>Detail</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Primary Audience</td><td>C-suite executives, tech entrepreneurs, institutional investors</td></tr>
+          <tr><td>Secondary Audience</td><td>VPs of Technology, Operations &amp; Marketing at enterprise firms</td></tr>
+          <tr><td>Psychographic</td><td>Early adopters navigating AI, agentic automation &amp; ethical technology</td></tr>
+          <tr><td>Comparable Media</td><td>Forbes, MIT Technology Review, Wired</td></tr>
+          <tr><td>Show Infrastructure</td><td>Fully autonomous AI C-Suite powered by KGU International · 15 Foundational Principles · Digital Twin integration</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
 
-    <script src="js/script.js"></script>
+  <!-- ═══════════════════════════════════
+       REACH & GROWTH
+       ═══════════════════════════════════ -->
+  <section>
+    <div class="page">
+      <div class="slide-label reveal">Reach &amp; Growth</div>
+      <h2 class="section-h reveal">The Numbers That<br /><span class="gold">Matter to Your CFO</span></h2>
+      <p class="section-sub reveal">Launch-phase show, Fortune 500 distribution strategy — backed by autonomous AI infrastructure no other podcast has.</p>
+
+      <div class="stats-row cols-4 reveal-group">
+        <div class="stat-card">
+          <div class="stat-num">2×</div>
+          <div class="stat-label">Weekly episodes<br />Tue &amp; Thu</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">15</div>
+          <div class="stat-label">Foundational principles<br />every episode</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">24/7</div>
+          <div class="stat-label">AI digital twin active<br />for Visionary+ sponsors</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">50K+</div>
+          <div class="stat-label">Projected listeners<br />by end of Q3 2026</div>
+        </div>
+      </div>
+
+      <div class="reach-box reveal">
+        <div class="reach-box-label">WHY LAUNCH-PHASE MATTERS FOR SPONSORS</div>
+        <div class="reach-cols">
+          <div class="reach-col">
+            <h4>Category Lock-In</h4>
+            <p>Founding sponsors own their vertical. No competitor at your tier — guaranteed in contract.</p>
+          </div>
+          <div class="reach-col">
+            <h4>Lowest CPM Window</h4>
+            <p>Comparable AI podcasts charge $80–$120 CPM at scale. Lock in launch pricing before Episode 20.</p>
+          </div>
+          <div class="reach-col">
+            <h4>Audience Shaping</h4>
+            <p>Visionary+ sponsors influence episode topics and co-create content aligned to their mission.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       15 FOUNDATIONAL PRINCIPLES
+       ═══════════════════════════════════ -->
+  <section id="principles" class="section-dark">
+    <div class="page">
+      <div class="slide-label reveal">The Foundation</div>
+      <h2 class="section-h reveal">15 <span class="gold">Foundational</span> Principles</h2>
+      <p class="section-sub reveal">The code we operate by. Every episode, every decision, every brand we partner with.</p>
+
+      <div class="principles-grid reveal-group">
+        <div class="principle-card"><span class="p-num">01</span><span class="p-text">Truth above all — always cite verifiable sources</span></div>
+        <div class="principle-card"><span class="p-num">02</span><span class="p-text">No political affiliation or partisan bias</span></div>
+        <div class="principle-card"><span class="p-num">03</span><span class="p-text">No religion-based assumptions or exclusions</span></div>
+        <div class="principle-card"><span class="p-num">04</span><span class="p-text">Every human deserves access to AI education</span></div>
+        <div class="principle-card"><span class="p-num">05</span><span class="p-text">Solutions must be actionable and measurable</span></div>
+        <div class="principle-card"><span class="p-num">06</span><span class="p-text">Technology serves people — never replaces humanity</span></div>
+        <div class="principle-card"><span class="p-num">07</span><span class="p-text">Radical transparency in operations and intent</span></div>
+        <div class="principle-card"><span class="p-num">08</span><span class="p-text">The Love Effect — lead with empathy and care</span></div>
+        <div class="principle-card"><span class="p-num">09</span><span class="p-text">Facts are established before opinions are formed</span></div>
+        <div class="principle-card"><span class="p-num">10</span><span class="p-text">Continuous improvement — always learning, evolving</span></div>
+        <div class="principle-card"><span class="p-num">11</span><span class="p-text">Sponsor relationships built on mutual value creation</span></div>
+        <div class="principle-card"><span class="p-num">12</span><span class="p-text">AI augments human potential — it does not diminish it</span></div>
+        <div class="principle-card"><span class="p-num">13</span><span class="p-text">Accountability — we own our mistakes publicly</span></div>
+        <div class="principle-card"><span class="p-num">14</span><span class="p-text">Community first — audience success defines our success</span></div>
+        <div class="principle-card"><span class="p-num">15</span><span class="p-text">The future is built today — act with urgency and purpose</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       JOIN / CTA
+       ═══════════════════════════════════ -->
+  <section id="join" class="cta-section">
+    <div class="page">
+      <div class="slide-label">JOIN THE MOVEMENT</div>
+      <h2>Be First.<br /><span class="gold">Claim Your Spot.</span></h2>
+      <p>Whether you're a listener, a business owner, or a sponsor who wants a digital twin working 24/7 — this is where it starts.</p>
+
+      <form id="joinForm" class="glass-form">
+        <div class="form-title">Join the Waitlist</div>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Your full name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="your@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="interest">I'm joining as a...</label>
+          <select id="interest" required>
+            <option value="">Select your role</option>
+            <option value="listener">Listener / Community Member</option>
+            <option value="sponsor">Sponsor / Brand Partner</option>
+            <option value="business">Business Owner / Executive</option>
+            <option value="expert">AI Expert / Collaborator</option>
+            <option value="media">Media / Press</option>
+          </select>
+        </div>
+        <button type="submit" id="submitBtn" class="btn btn-gold btn-block">Reserve My Spot</button>
+        <div class="form-status" id="formStatus"></div>
+      </form>
+
+      <div class="contact-row">
+        <div class="contact-item">
+          <label>Email</label>
+          <span>contact@survivethrive.ai</span>
+        </div>
+        <div class="contact-item">
+          <label>Sponsorship</label>
+          <span>sponsors@kguinternational.com</span>
+        </div>
+        <div class="contact-item">
+          <label>Pitch Deck</label>
+          <span><a href="sponsor_pitch_deck.html" target="_blank" style="color:var(--gold);">View Full Deck →</a></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════ -->
+  <footer class="footer">
+    <div class="page">
+      <div class="footer-close">
+        How to Survive &amp; <span class="gold">Thrive</span> in the High Tech World of AI
+        <small>kguinternational.com &nbsp;·&nbsp; &copy; 2026 KGU International. All rights reserved.</small>
+      </div>
+      <p class="footer-legal">
+        This website and all associated materials are the confidential intellectual property of KGU International.
+        All sponsorship offers are subject to a formal Statement of Work and executed agreement.
+        "No Human Left Behind" and "The Love Effect" are core operating principles of KGU International.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
 </body>
 </html>
